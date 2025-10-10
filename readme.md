@@ -11,4 +11,4 @@ Boosted regression trees (also known as gradient boosting machines for regressio
 * Spambase Dataset
 * Boston Dataset
 
-For implementation and results see: feature_engineering.ipynb
+For implementation and results see: boosted_regression_tree.ipynb
